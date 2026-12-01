@@ -1,0 +1,7 @@
+status = "Planned"
+type = "Service Alert"
+start_date = 2026-12-14T09:00:00
+end_date = 2026-12-14T17:00:00
+scope = "/work file system"
+impact = "/work file system will be removed from Cirrus login and compute nodes"
+reason = "Storage hosting /work is end of life"
