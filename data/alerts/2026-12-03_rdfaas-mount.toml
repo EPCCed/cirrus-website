@@ -1,0 +1,7 @@
+status = "Planned"
+type = "Service Alert"
+start_date = 2026-12-03T09:00:00
+end_date = 2026-12-03T17:00:00
+scope = "Login and compute nodes"
+impact = "RDFaaS data will become available on Cirrus"
+reason = "Mounting RDFaaS data on Cirrus"
