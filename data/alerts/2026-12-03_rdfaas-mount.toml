@@ -1,4 +1,4 @@
-status = "Planned"
+status = "Resolved"
 type = "Service Alert"
 start_date = 2026-12-03T09:00:00
 end_date = 2026-12-03T17:00:00
