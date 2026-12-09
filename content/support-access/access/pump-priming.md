@@ -9,7 +9,7 @@ access to Cirrus for a limited number of coreh over a six month period.
 
 Applications should meet the following criteria:
 
-- Existing users of Cirrus are not eligible for Pump Priming access
+- Existing users of Cirrus are not eligible for Pump Priming access - except for those that have existing accounts via the Driving Test or other training routes
 - There must be clear evidence that the resources are being used to prepare for a potential full access application via the [UKRI Grant](../ukri-grant/) or [General academic](../general-eidf/) access routes
 
 Extensions will only be granted in exceptional cases.
