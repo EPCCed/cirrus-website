@@ -134,12 +134,26 @@ enableRobotsTXT         = true
     url        = "/industry/"
     weight     = 4
 
+# Community menu
+[[menu.main]]
+    name       = "Community"
+    identifier = "menu.community"
+    url        = "/community/"
+    weight     = 5
+
+[[menu.main]]
+    name       = "Community Centres of Excellence"
+    url        = "/community/cce/"
+    weight     = 1
+    parent     = "menu.community"
+
+
 # SAFE login link
 [[menu.main]]
     name       = "SAFE Login"
     identifier = "menu.safe"
     url        = "https://safe.epcc.ed.ac.uk"
-    weight     = 5
+    weight     = 6
 
 #########################
 # Top level carousel setup
