@@ -6,7 +6,7 @@ summary:
 
 ## Description
 
-This page provides basic information for potential bidders to the [UKRI Community Centre (CCE) of Excellence call](https://www.ukri.org/opportunity/uk-compute-roadmap-community-centres-of-excellence/).
+This page provides basic information for potential submissions to the [UKRI Community Centre (CCE) of Excellence call](https://www.ukri.org/opportunity/uk-compute-roadmap-community-centres-of-excellence/).
 
 
 The Cirrus NCR team are also happy to arrange individual meetings with potential CCE submission teams to discuss specifics of how the CCE could work with the service and what the service can offer the CCE. If you wish to arrange such a meeting, please contact [support@cirrus.ac.uk](mailto:support@cirrus.ac.uk) to arrange a convenient time.  
