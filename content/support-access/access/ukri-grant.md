@@ -6,6 +6,13 @@ summary: Adding Cirrus access to research grants/fellowships
 
 You can include Cirrus on UKRI funding applications when you are applying for funding (if you already have an active grant then you should consider using existing grant funds to pay for access via the [General Academic Access route](general-eidf.md)).
 
+Most UKRI funding routes are eligible for access via the research grants route, including (but not limited to):
+
+- UKRI grant funding calls
+- UKRI fellowships
+- UKRI responsive mode
+- Innovate UK Knowledge Transfer Partnerships
+
 ## Eligibility
 
 To lead an application for Cirrus academic access, you usually need to meet the [Individual eligibility criteria from UKRI](https://www.ukri.org/apply-for-funding/before-you-apply/individual-eligibility/).
