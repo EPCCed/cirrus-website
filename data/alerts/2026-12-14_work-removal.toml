@@ -3,5 +3,5 @@ type = "Service Alert"
 start_date = 2026-12-14T09:00:00
 end_date = 2026-12-14T17:00:00
 scope = "/work file system"
-impact = "/work file system will be removed from Cirrus login and compute nodes"
+impact = "/work file system will be removed from Cirrus login and compute nodes. Users may temporarily see errors like `error: _read_lustre_counters: can't find Lustre stats` until the change is fully-complete."
 reason = "Storage hosting /work is end of life"
