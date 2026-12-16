@@ -1,0 +1,7 @@
+status = "Planned"
+type = "Service Alert"
+start_date = 2026-12-23T09:00:00
+end_date = 2027-01-05T17:00:00
+scope = "Open OnDemand"
+impact = "Open OnDemand web interface to Cirrus will not be available"
+reason = "Open OnDemand access disabled for the festive period"
