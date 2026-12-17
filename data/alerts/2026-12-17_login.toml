@@ -1,7 +1,7 @@
 status = "Ongoing"
 type = "Service Alert"
 start_date = 2026-12-16T23:40:00
-end_date = 2026-12-21T16:00
+end_date = 2026-12-21T16:00:00
 scope = "Login access"
 impact = "Login access is disabled. Jobs continue to run as normal"
 reason = "A serious security issue is being investigated"
